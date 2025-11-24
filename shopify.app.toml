@@ -1,0 +1,41 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+# npm install -g @shopify/cli@latest
+# shopify app deploy
+
+client_id = "a839ba5ce7dc22792b59609c41c572cc"
+name = "DLTRANS TRANSPORTADORA"
+application_url = "https://simply-engaging-jaybird.ngrok-free.app/shopify/launch"
+embedded = true
+handle = "dltrans-transportadora"
+
+[webhooks]
+api_version = "2025-07"
+
+# Obligatorios GDPR
+[[webhooks.subscriptions]]
+compliance_topics = ["customers/data_request", "customers/redact", "shop/redact"]
+uri = "https://simply-engaging-jaybird.ngrok-free.app/shopify/webhooks"
+
+# Obligatorios de cumplimiento (fulfillment orders)
+[[webhooks.subscriptions]]
+topic = "fulfillment_orders/create"
+uri   = "https://simply-engaging-jaybird.ngrok-free.app/shopify/webhooks"
+
+[[webhooks.subscriptions]]
+topic = "fulfillment_orders/fulfillment_request_submitted"
+uri   = "https://simply-engaging-jaybird.ngrok-free.app/shopify/webhooks"
+
+[[webhooks.subscriptions]]
+topic = "fulfillment_orders/cancellation_request_submitted"
+uri   = "https://simply-engaging-jaybird.ngrok-free.app/shopify/webhooks"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_custom_fulfillment_services,read_customers,read_customer_data_erasure,write_customer_data_erasure,read_orders,read_products,write_products,customer_read_orders"
+optional_scopes = [ ]
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [
+  "https://simply-engaging-jaybird.ngrok-free.app/shopify/callback"
+]

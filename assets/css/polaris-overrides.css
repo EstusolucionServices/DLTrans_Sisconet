@@ -1,0 +1,15 @@
+/* Sincroniza los márgenes entre Polaris y Bootstrap */
+.Polaris-Card__Header h5,
+.Polaris-Card__Header h2 {
+    margin-bottom: 0;
+}
+
+.Polaris-Page {
+    margin-top: 1rem;
+}
+
+/* Ajusta visualmente los botones de Polaris dentro del admin iframe */
+.Polaris-Button {
+    border-radius: 0.5rem;
+    font-weight: 500;
+}

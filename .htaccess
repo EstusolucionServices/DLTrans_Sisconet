@@ -1,0 +1,19 @@
+RewriteEngine On
+# RewriteBase /zonacliente/DLT/ShopiDL/
+
+# 1) Pasa el Authorization a PHP (coloca esto ANTES de la regla a index.php)
+#RewriteCond %{HTTP:Authorization} .
+#RewriteRule .* - [E=HTTP_AUTHORIZATION:%0]
+RewriteCond %{HTTP:Authorization} ^(.*)
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%1]
+
+# (Alternativa robusta, si el de arriba no funciona en tu host)
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
+
+# 2) Si el archivo o directorio existe, no reescribir
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# 3) Redirigir todo a index.php (sin RewriteBase)
+RewriteRule ^ index.php [L]
+# RewriteRule ^(.*)$ index.php/$1 [L]

@@ -1,0 +1,77 @@
+/* ====== Polaris-like theme for Bootstrap ====== */
+body {
+    background-color: #F6F6F7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #212B36;
+}
+.navbar {
+    background-color: #fff;
+    border-bottom: 1px solid #DFE3E8;
+}
+.navbar-brand {
+    color: #212B36 !important;
+    font-weight: 600;
+}
+.card {
+    margin-top: 20px;
+    border: 1px solid #DFE3E8;
+    border-radius: 0.5rem;
+    background: #fff;
+}
+.card-title {
+    font-weight: 600;
+    color: #212B36;
+}
+
+/* Botón Polaris-like */
+.btn-polaris {
+    background-color: #008060;
+    color: #fff;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 6px 14px;
+    border: none;
+}
+.btn-polaris:hover {
+    background-color: #006E52;
+    color: #fff;
+}
+.btn-outline-polaris {
+    border: 1px solid #008060;
+    color: #008060;
+    border-radius: 6px;
+    padding: 6px 14px;
+}
+.btn-outline-polaris:hover {
+    background-color: #F1F2F3;
+}
+
+/* Tabla Polaris */
+table.dataTable {
+    border-collapse: collapse !important;
+}
+table.dataTable thead {
+    background: #F9FAFB;
+    border-bottom: 2px solid #DFE3E8;
+}
+table.dataTable th {
+    color: #212B36;
+    font-weight: 600;
+}
+table.dataTable tbody tr:hover {
+    background-color: #F1F2F3 !important;
+}
+.dataTables_empty {
+    text-align: center;
+    color: #6C737F;
+    font-style: italic;
+}
+
+/* Modal Polaris-like */
+.modal-header {
+    background-color: #008060;
+    color: #fff;
+}
+.modal-title {
+    font-weight: 600;
+}
